@@ -1,0 +1,15 @@
+C:\Users\user\source\repos\NASACLI\NASACLI\bin\Debug\net8.0\NASACLI.exe
+C:\Users\user\source\repos\NASACLI\NASACLI\bin\Debug\net8.0\NASAmissions.txt
+C:\Users\user\source\repos\NASACLI\NASACLI\bin\Debug\net8.0\NASACLI.deps.json
+C:\Users\user\source\repos\NASACLI\NASACLI\bin\Debug\net8.0\NASACLI.runtimeconfig.json
+C:\Users\user\source\repos\NASACLI\NASACLI\bin\Debug\net8.0\NASACLI.dll
+C:\Users\user\source\repos\NASACLI\NASACLI\bin\Debug\net8.0\NASACLI.pdb
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\NASACLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\NASACLI.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\NASACLI.AssemblyInfo.cs
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\NASACLI.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\NASACLI.dll
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\refint\NASACLI.dll
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\NASACLI.pdb
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\NASACLI.genruntimeconfig.cache
+C:\Users\user\source\repos\NASACLI\NASACLI\obj\Debug\net8.0\ref\NASACLI.dll
