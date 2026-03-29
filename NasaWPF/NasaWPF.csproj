@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Resource Include="rocket.png"/>
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\NASACLI\NASACLI.csproj" />
   </ItemGroup>
 
