@@ -86,14 +86,14 @@ namespace NasaWPF
                     Kategoria = "Emberes küldetések",
                     Db = human.Count,
                     AtlagHasznosTeher = human.Any() ? $"{System.Math.Round(human.Average(x => x.HasznosTeher),2):N2} kg" : "-",
-                    AtlagKolcseg = human.Any() ? $"{System.Math.Round(human.Average(x => x.Koltseg),2):N2} mrd USD" : "-"
+                    AtlagKolcseg = human.Any() ? $"{System.Math.Round(human.Average(x => x.Koltseg),2):N2} mrd USD$" : "-"
                 },
                 new
                 {
                     Kategoria = "Nem emberes küldetések",
                     Db = nonHuman.Count,
                     AtlagHasznosTeher = nonHuman.Any() ? $"{System.Math.Round(nonHuman.Average(x => x.HasznosTeher),2):N2} kg" : "-",
-                    AtlagKolcseg = nonHuman.Any() ? $"{System.Math.Round(nonHuman.Average(x => x.Koltseg),2):N2} mrd USD" : "-"
+                    AtlagKolcseg = nonHuman.Any() ? $"{System.Math.Round(nonHuman.Average(x => x.Koltseg),2):N2} mrd USD$" : "-"
                 }
             };
 
